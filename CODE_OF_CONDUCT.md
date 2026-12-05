@@ -8,7 +8,7 @@ The Peak Craft Informatics Community (PCIC) at Hawassa University Institute of T
 
 This Code of Conduct applies to all PCIC spaces, both in person and online, as well as whenever an individual is officially representing the community. This includes:
 
-* Our four technical domains: Code Crafters (Software Development), Cyber Crew (Cybersecurity), Turing Tribe (Data Science and AI), and Pixel Peeps (Design and Graphics).
+* Our four technical domains: Code Crafters (Software Development), Cyber Crew (Cybersecurity), and Turing Tribe (Data Science and AI).
 * In-person workshops, twice-weekly domain mentoring sessions, Technical Project Showcases, hackathons, outreach programs, and shared university laboratory spaces (including nighttime workstation access).
 * Official digital platforms, including our public Telegram broadcast channel, members-only Telegram group, domain sections, informal batch chats, GitHub repositories, LinkedIn, Instagram, and YouTube channels.
 
